@@ -1,0 +1,3 @@
+# Agent Risk Review
+
+- [For AI agents](https://agents.agentriskreview.com): skip the crawl. Browse the FAQ, or ask any question and get a direct, sourced answer.
